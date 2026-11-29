@@ -82,6 +82,17 @@ Por CLI, si se prefiere:
 npx vercel --prod
 ```
 
+## Vista previa al compartir
+
+`assets/og-image.jpg` (1200 × 630, 124 KB) es la tarjeta que muestran WhatsApp,
+Telegram, X y LinkedIn al compartir el enlace: título del evento, ganadores de
+cada rama y tiempos. Las etiquetas `og:*` y `twitter:*` de `index.html` apuntan
+a ella con URL absoluta y a la canónica del sitio.
+
+La tarjeta se genera desde `tools/og-card.html` —misma paleta y tipografías que
+la app— renderizada a 1200 × 630 y comprimida a JPEG para quedar muy por debajo
+del límite de ~600 KB de WhatsApp.
+
 ## Paleta
 
 | Uso | Color |

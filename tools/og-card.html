@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Tarjeta Open Graph</title>
+<style>
+  :root {
+    --nogal-950: #120c09;
+    --nogal-900: #1a110d;
+    --nogal-800: #2a1c15;
+    --nogal-700: #3d2a1f;
+    --musgo-200: #dbe2bd;
+    --musgo-300: #bccc93;
+    --musgo-400: #a0b26a;
+    --musgo-500: #809547;
+    --musgo-600: #647734;
+    --cream: #f5efe5;
+    --cream-dim: #d3c7b8;
+    --muted: #a2907e;
+    --line: rgba(236, 226, 209, .14);
+    --mono: ui-monospace, "Cascadia Mono", "Segoe UI Mono", Consolas, monospace;
+    --font: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+
+  body {
+    position: relative;
+    background:
+      radial-gradient(120% 90% at 78% -20%, #3a2619 0%, transparent 55%),
+      linear-gradient(160deg, #241711 0%, var(--nogal-900) 45%, #140d0a 100%);
+    color: var(--cream);
+    font-family: var(--font);
+    padding: 58px 72px 54px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .glow {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+  }
+  .glow--moss {
+    width: 520px; height: 520px;
+    right: -140px; top: -200px;
+    background: radial-gradient(circle, rgba(128, 149, 71, .55), transparent 66%);
+  }
+  .glow--nogal {
+    width: 480px; height: 480px;
+    left: -180px; bottom: -240px;
+    background: radial-gradient(circle, rgba(120, 84, 52, .5), transparent 68%);
+  }
+  .mesh {
+    position: absolute; inset: 0;
+    background-image: repeating-linear-gradient(115deg, rgba(236, 226, 209, .03) 0 1px, transparent 1px 8px);
+  }
+
+  .top, .bottom { position: relative; z-index: 2; }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 7px 16px 7px 12px;
+    border: 1px solid rgba(236, 226, 209, .26);
+    border-radius: 100px;
+    background: rgba(42, 28, 21, .6);
+    color: var(--cream-dim);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+  }
+  .dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--musgo-400);
+    box-shadow: 0 0 12px 2px rgba(160, 178, 106, .8);
+  }
+
+  h1 {
+    margin-top: 26px;
+    font-size: 92px;
+    font-weight: 800;
+    line-height: .93;
+    letter-spacing: -.035em;
+    color: var(--cream);
+  }
+  h1 em {
+    display: block;
+    font-style: italic;
+    font-weight: 500;
+    color: var(--musgo-300);
+    letter-spacing: -.02em;
+  }
+
+  .sub {
+    margin-top: 20px;
+    font-size: 24px;
+    color: var(--cream-dim);
+    letter-spacing: -.01em;
+  }
+  .sub b {
+    font-weight: 650;
+    color: var(--cream);
+    border-bottom: 2px solid var(--musgo-500);
+    padding-bottom: 2px;
+  }
+
+  .bottom {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 28px;
+    align-items: end;
+  }
+
+  .winner {
+    padding: 18px 22px 20px;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--musgo-500);
+    border-radius: 16px;
+    background: linear-gradient(150deg, rgba(61, 42, 31, .9), rgba(26, 17, 13, .85));
+  }
+  .winner--f { border-left-color: var(--nogal-400); }
+
+  .winner dt {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--musgo-300);
+  }
+  .winner--f dt { color: #c69a72; }
+  .winner .name {
+    margin-top: 6px;
+    font-size: 23px;
+    font-weight: 650;
+    line-height: 1.2;
+    color: var(--cream);
+  }
+  .winner .time {
+    margin-top: 4px;
+    font-family: var(--mono);
+    font-size: 26px;
+    font-weight: 600;
+    color: var(--musgo-200);
+    letter-spacing: -.02em;
+  }
+
+  .meta {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding-top: 4px;
+    font-size: 15px;
+    color: var(--muted);
+  }
+  .meta b { color: var(--cream-dim); font-weight: 600; }
+  .tag {
+    padding: 6px 14px;
+    border: 1px solid rgba(160, 178, 106, .4);
+    border-radius: 100px;
+    color: var(--musgo-200);
+    font-family: var(--mono);
+    font-size: 13px;
+    letter-spacing: .02em;
+  }
+</style>
+</head>
+<body>
+  <div class="glow glow--moss"></div>
+  <div class="glow glow--nogal"></div>
+  <div class="mesh"></div>
+
+  <div class="top">
+    <p class="eyebrow"><span class="dot"></span>Cunditravesías Latam · Prueba nocturna</p>
+    <h1>Aguapanela Race<em>“C.R.I.”</em></h1>
+    <p class="sub"><b>Final C.R.I.</b> · Parque Útica — Alto de la Cruz · 1 km</p>
+  </div>
+
+  <div class="bottom">
+    <dl class="winner">
+      <dt>Ganador masculino</dt>
+      <dd class="name">Scheslesynger Ariza Prieto</dd>
+      <dd class="time">3:42,580</dd>
+    </dl>
+    <dl class="winner winner--f">
+      <dt>Ganadora femenina</dt>
+      <dd class="name">Leidy Yurani Martínez Niño</dd>
+      <dd class="time">5:24,870</dd>
+    </dl>
+    <p class="meta">
+      <span><b>36 finalistas</b> · 4F / 32M · Útica, Cundinamarca · <b>28 nov 2026</b></span>
+      <span class="tag">aguapanelaracecri.vercel.app</span>
+    </p>
+  </div>
+</body>
+</html>
