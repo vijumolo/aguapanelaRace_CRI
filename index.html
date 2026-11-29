@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1A110D">
+<meta name="description" content="Resultados de la final nocturna C.R.I. — Aguapanela Race, Parque Útica (Alto de la Cruz), 1 km. Filtra por nombre, dorsal, género y ciudad.">
+<title>Resultados C.R.I. · Aguapanela Race — Útica 2026</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%232a1c15'/><path d='M8 21 16 10l8 11' fill='none' stroke='%23a0b26a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#resultados">Saltar a los resultados</a>
+
+<div class="atmosphere" aria-hidden="true">
+  <span class="glow glow--moss"></span>
+  <span class="glow glow--nogal"></span>
+  <span class="mesh"></span>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">
+      <span class="pulse" aria-hidden="true"></span>
+      Cunditravesías Latam · Prueba nocturna
+    </p>
+
+    <h1 class="hero__title">
+      Aguapanela Race
+      <span class="hero__title-mark">“C.R.I.”</span>
+    </h1>
+
+    <p class="hero__sub">
+      <strong>Final C.R.I.</strong> · Parque Útica — Alto de la Cruz · 1 km
+    </p>
+
+    <ul class="hero__facts" aria-label="Datos del evento">
+      <li><span class="fact__k">Fecha</span> 28 nov 2026</li>
+      <li><span class="fact__k">Distancia</span> 1 km</li>
+      <li><span class="fact__k">Sede</span> Útica, Cundinamarca</li>
+      <li><span class="fact__k">Finalistas</span> 36</li>
+    </ul>
+
+    <dl class="hero__stats" aria-label="Resumen general de la carrera">
+      <div class="stat">
+        <dt>Finalistas</dt>
+        <dd>36</dd>
+      </div>
+      <div class="stat">
+        <dt>Femenino</dt>
+        <dd>4</dd>
+      </div>
+      <div class="stat">
+        <dt>Masculino</dt>
+        <dd>32</dd>
+      </div>
+      <div class="stat stat--best">
+        <dt>Mejor tiempo</dt>
+        <dd>3:42,580</dd>
+        <span class="stat__note">Scheslesynger Ariza Prieto</span>
+      </div>
+    </dl>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="filters" aria-labelledby="filters-title">
+    <div class="filters__bar">
+      <h2 id="filters-title" class="sr-only">Filtros de resultados</h2>
+
+      <div class="field field--search">
+        <label for="q">Buscar atleta</label>
+        <div class="input-wrap">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+          <input id="q" type="search" autocomplete="off" placeholder="Nombre, dorsal o ciudad…" enterkeyhint="search">
+          <button type="button" id="q-clear" class="input-clear" hidden aria-label="Borrar búsqueda">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <fieldset class="field field--seg">
+        <legend>Género</legend>
+        <div class="seg" role="group" aria-label="Filtrar por género">
+          <input type="radio" name="gender" id="g-all" value="all" checked>
+          <label for="g-all">Todos</label>
+          <input type="radio" name="gender" id="g-f" value="F">
+          <label for="g-f">Femenino</label>
+          <input type="radio" name="gender" id="g-m" value="M">
+          <label for="g-m">Masculino</label>
+        </div>
+      </fieldset>
+
+      <div class="field field--city">
+        <label for="city">Ciudad</label>
+        <div class="select-wrap">
+          <select id="city">
+            <option value="all">Todas las ciudades</option>
+          </select>
+          <svg class="icon icon--chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </div>
+      </div>
+
+      <div class="field field--sort">
+        <label for="sort">Ordenar por</label>
+        <div class="select-wrap">
+          <select id="sort">
+            <option value="pos">Posición</option>
+            <option value="time">Tiempo (menor a mayor)</option>
+            <option value="name">Nombre (A–Z)</option>
+            <option value="dorsal">Dorsal</option>
+            <option value="vel">Velocidad (mayor a menor)</option>
+          </select>
+          <svg class="icon icon--chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </div>
+      </div>
+
+      <button type="button" id="reset" class="btn-reset">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.6-5.9"/><path d="M4 4v4h4"/></svg>
+        Limpiar
+      </button>
+    </div>
+  </section>
+
+  <section class="overview" aria-label="Resumen según los filtros">
+    <p class="overview__count" id="count" aria-live="polite">36 atletas</p>
+    <dl class="overview__stats">
+      <div>
+        <dt>Mejor tiempo</dt>
+        <dd id="ov-best">—</dd>
+        <span id="ov-best-name" class="overview__note"></span>
+      </div>
+      <div>
+        <dt>Ritmo medio</dt>
+        <dd id="ov-avg">—</dd>
+        <span id="ov-avg-note" class="overview__note">del grupo filtrado</span>
+      </div>
+      <div>
+        <dt>Amplitud</dt>
+        <dd id="ov-spread">—</dd>
+        <span id="ov-spread-note" class="overview__note">entre 1.º y último</span>
+      </div>
+      <div>
+        <dt>Ciudades</dt>
+        <dd id="ov-cities">—</dd>
+        <span id="ov-cities-note" class="overview__note">representadas</span>
+      </div>
+    </dl>
+  </section>
+
+  <section class="podium-block" id="podium-block" aria-labelledby="podium-title">
+    <div class="section-head">
+      <h2 id="podium-title">Podio de la selección</h2>
+      <p>Los tres mejores tiempos de la selección actual.</p>
+    </div>
+    <ol class="podium" id="podium"></ol>
+  </section>
+
+  <section class="results" id="resultados" aria-labelledby="results-title">
+    <div class="section-head">
+      <h2 id="results-title">Resultados oficiales</h2>
+      <p>Posición por género, tiempo final y diferencia con el ganador de cada rama.</p>
+    </div>
+
+    <div id="groups"></div>
+
+    <noscript>
+      <p class="noscript">
+        Esta aplicación necesita JavaScript para filtrar los resultados. Los tiempos
+        también están disponibles en el archivo oficial <code>ETAPA X GENERO.pdf</code>.
+      </p>
+    </noscript>
+
+    <div class="empty" id="empty" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+      <p class="empty__title">Sin resultados</p>
+      <p class="empty__text">Ningún atleta coincide con los filtros seleccionados.</p>
+      <button type="button" class="btn-ghost" id="empty-reset">Restablecer filtros</button>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <p>
+      <strong>Cunditravesías Latam</strong> · Aguapanela Race “C.R.I.” — Final ·
+      Parque Útica, Alto de la Cruz, Cundinamarca · 28 de noviembre de 2026.
+    </p>
+    <p class="foot__meta">
+      Datos tomados del archivo oficial <code>ETAPA X GENERO.pdf</code>. Todos los
+      participantes figuran con Colombia como país. Tiempos en formato
+      <code>m:ss,mmm</code>.
+    </p>
+  </div>
+</footer>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

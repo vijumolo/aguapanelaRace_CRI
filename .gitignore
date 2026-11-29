@@ -1,0 +1,13 @@
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
+
+# Entornos y dependencias
+node_modules/
+.venv/
+__pycache__/
+
+# Vercel
+.vercel
