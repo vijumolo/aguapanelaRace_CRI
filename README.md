@@ -58,6 +58,28 @@ ETAPA X GENERO.pdf    fuente original
   «Sin dato».
 - Tiempos en formato `m:ss,mmm` (minutos, segundos, milésimas).
 
+## Publicación en Vercel
+
+El proyecto es un sitio estático puro: no hay build, Vercel sirve `index.html` y
+`assets/` tal cual (`vercel.json` solo activa URLs limpias y cacheo de assets).
+`.vercelignore` deja fuera del sitio publicado el PDF, las capturas y `tools/`,
+que siguen en el repositorio.
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/vijumolo/aguapanelaRace_CRI)
+
+Importación manual:
+
+1. Abrir <https://vercel.com/new/import?s=https%3A%2F%2Fgithub.com%2Fvijumolo%2FaguapanelaRace_CRI>.
+2. Proyecto: **vijumolo/aguapanelaRace_CRI**. Framework preset: **Other**.
+   Build command y Output directory: vacíos.
+3. **Deploy**. Cada `git push` a `main` vuelve a desplegar automáticamente.
+
+Por CLI, si se prefiere:
+
+```powershell
+npx vercel --prod
+```
+
 ## Paleta
 
 | Uso | Color |
