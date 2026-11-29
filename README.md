@@ -60,6 +60,8 @@ ETAPA X GENERO.pdf    fuente original
 
 ## Publicación en Vercel
 
+**Sitio en producción:** <https://aguapanelaracecri.vercel.app>
+
 El proyecto es un sitio estático puro: no hay build, Vercel sirve `index.html` y
 `assets/` tal cual (`vercel.json` solo activa URLs limpias y cacheo de assets).
 `.vercelignore` deja fuera del sitio publicado el PDF, las capturas y `tools/`,
